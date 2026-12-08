@@ -1,8 +1,14 @@
-Proceso suma
-	Escribir 'Ingresa un numeroo';
-	Leer A ;
-	resultado <- A ^ 3;
-	Escribir  "El resultado es ", resultado;
-	
-	
-FinProceso
+Algoritmo sin_titulo
+	Algoritmo Suma
+		Definir num1, num2, resultado Como Real
+		
+		Escribir "Ingresa el primer numero:"
+		Leer num1
+		
+		Escribir "Ingresa el segundo numero:"
+		Leer num2
+		
+		resultado <- num1 + num2
+		
+		Escribir "La suma es: ", resultado
+FinAlgoritmo
