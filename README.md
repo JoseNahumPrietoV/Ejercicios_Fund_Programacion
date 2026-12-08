@@ -1,2 +1,2 @@
-# Ejercicios_Fund_Programacion
-Ejercicios de Primer Semestre
+# mis-tareas-Onix
+repositorio de mis actividades de universidad 
